@@ -1,0 +1,12 @@
+# Data (download separately, see data/README.md)
+data/*.csv
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# OS files
+.DS_Store
+Thumbs.db
