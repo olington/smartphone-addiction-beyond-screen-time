@@ -31,9 +31,9 @@ Hi! I'm a data scientist in training who likes turning data into clear visual st
 <!-- Edit this paragraph to fit your own background and goals -->
 I chose this project for my portfolio because it focuses on communication: picking the right chart for each question, designing for a non-technical audience, and building a narrative from context to insight.
 
-- 💼 **LinkedIn:** [your-linkedin](https://www.linkedin.com/in/your-profile)
-- 📧 **Email:** your.email@example.com
-- 🌐 **Portfolio:** [your-site](https://your-site.example)
+- 💼 **LinkedIn:** https://www.linkedin.com/in/ola-o-67664944/
+- 📧 **Email:** ola.olupeka@gmail.com
+- 🌐 **Portfolio:** https://olington.github.io/OlaOlupeka.github.io/
 
 ---
 
